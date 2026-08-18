@@ -1,0 +1,96 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.BYTIMESUSE 
+Response Variable          cen1            
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+    Probability modeled is cen1='0'     
+
+Ordered Value  cen1      Total Frequency
+-------------  --------  ---------------
+            1  0                      23
+            2  1                       1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          29.002
+-2 Log L      9.002
+SC           40.783
+
+                 Analysis of Maximum Likelihood Estimates                  
+
+Parameter         DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  --------  --------  --------------  ---------------  ----------
+Intercept          1    0.7817          2.6024           0.0902      0.7639
+gt70k              1    0.1310          1.6697           0.0062      0.9375
+pabmicat_1         1   -0.4935          1.7306           0.0813      0.7755
+pabmicat_2         1   -0.5008          1.8999           0.0695      0.7921
+bmicat_1           1    0.1818          1.9086           0.0091      0.9241
+bmicat_2           1   -0.5150          1.5308           0.1132      0.7366
+coll_grad          1    0.8102          1.7310           0.2191      0.6397
+smoke_3            1    0.9746          1.8471           0.2784      0.5978
+white              1    0.5981          1.3377           0.1999      0.6548
+Rt_f1              1    0.9017          1.5517           0.3377      0.5612
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+gt70k                1.140         0.043        30.069
+pabmicat_1           0.610         0.021        18.145
+pabmicat_2           0.606         0.015        25.104
+bmicat_1             1.199         0.028        50.536
+bmicat_2             0.598         0.030        12.004
+coll_grad            2.248         0.076        66.880
+smoke_3              2.650         0.071        98.972
+white                1.819         0.132        25.027
+Rt_f1                2.464         0.118        51.576
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.083
+Pairs                     23  c             1.000
+
+
+  Obs  id  cen1  Rt_f1      PCN1
+-----  --  ----  -----  --------
+    1   1     0      0  0.745915
+    2   2     0      0  0.779498
+    3   3     0      1  0.876814
+    4   4     0      0  0.907193
+    5   5     0      0  0.845075
+    6   6     0      1  0.869616
+    7   7     0      0  0.765217
+    8   8     0      0  0.844573
+    9   9     0      0  0.848507
+   10  10     0      0  0.744236
+
+... 14 more observations (showing 10 of 24)
+
+                                                  The MEANS Procedure
+
+ Variable  Label                        N           Mean        Minimum        Maximum
+ -------------------------------------------------------------------------------------
+ PCN1      Predicted Probability       24      0.8297480      0.4435410      0.9757920
+ -------------------------------------------------------------------------------------
+

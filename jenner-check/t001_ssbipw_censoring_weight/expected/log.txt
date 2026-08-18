@@ -1,0 +1,20 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA bytimesuse
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote bytimesuse (24 rows, 48 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=bytimesuse
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset cweightn1 written with 24 observations.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=cweightn1
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
