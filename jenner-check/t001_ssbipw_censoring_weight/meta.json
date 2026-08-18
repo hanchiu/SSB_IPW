@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ssbipw_censoring_weight",
+  "source_file": "ssbipw_6.13.2021.sas",
+  "source_blob_sha": "d45854a5d8d411540096cd079fc07423c5e2d7d3",
+  "source_commit": "8de82cc2673479e4f4a33271b5a59827572c7200",
+  "notes": "First PROC LOGISTIC block from the censoring-weight numerator ladder ('Fit numerator of censoring weight models', wave 1: cen1 ~ gt70k pabmicat_1 pabmicat_2 bmicat_1 bmicat_2 coll_grad smoke_3 white Rt_f1). The original chains six of these plus a matching denominator ladder and a treatment-weight ladder (~24 PROC LOGISTIC calls total); Jenner's anonymous-tier PROC LOGISTIC (shells to Python statsmodels) took ~8-14s per call in testing, so the full chained script reliably exceeds the 30s anonymous-tier timeout (confirmed: 2 chained calls alone took 27.5s). This bundle ships the single representative wave-1 model plus PROC PRINT/PROC MEANS on its output, well within budget. Mock data (a 24-row synthetic panel built from the variable dictionary documented in the script's own header comment block, replacing 'libname SSB \"\\\\DON\\hanchiu\"; set ssb.ssbworkshop;' -- a private UNC path + real cohort dataset, not used, see run log for data-sensitivity note) is inlined directly in script.sas so it also runs standalone via /v1/quick for the PR's runnable example. Quasi-complete-separation warning in the captured log is a synthetic-sample artifact (1/24 positives for cen1), not a script or engine defect."
+}

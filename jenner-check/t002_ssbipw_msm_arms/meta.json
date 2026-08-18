@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ssbipw_msm_arms",
+  "source_file": "ssbipw_6.13.2021.sas",
+  "source_blob_sha": "d45854a5d8d411540096cd079fc07423c5e2d7d3",
+  "source_commit": "8de82cc2673479e4f4a33271b5a59827572c7200",
+  "notes": "Back half of the script: weighted PROC REG marginal structural model (BMIZ_ET on the treatment-history + baseline covariates, weight stabw) plus all four counterfactual-arm contrasts ('Arm1'..'Arm4', setting rbar to (1,1,1,1,1,1), (0,0,0,0,0,0), mom-only, kid-only) and the final results merge/print. The original builds `stabw` upstream via the same PROC LOGISTIC censoring/treatment ladder as t001 (too slow to chain in one 30s anonymous-tier request -- see t001's meta.json); this bundle starts from a synthetic panel that already carries a plausible stabw column, so the MSM regression and arm-contrast logic run exactly as written. Data: 24-row synthetic panel, not the repo's real ssbworkshop.sas7bdat cohort file (not used -- see run log for data-sensitivity note)."
+}

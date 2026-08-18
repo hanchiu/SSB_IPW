@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T02:30:00Z",
+  "_captured_run_id": "r_08733bc031674f01983fe71c526a843f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bytimesuse (24 rows, 48 columns).",
+    "NOTE: PROC LOGISTIC data=bytimesuse",
+    "NOTE: Output dataset cweightn1 written with 24 observations.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
